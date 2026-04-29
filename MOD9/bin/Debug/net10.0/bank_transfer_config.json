@@ -1,0 +1,18 @@
+{
+  "lang": "en",
+  "transfer": {
+    "threshold": 0,
+    "low_fee": 0,
+    "high_fee": 0
+  },
+  "confirmation": {
+    "en": "yes",
+    "id": "ya"
+  },
+  "methods": [
+    "RTO (real-time)",
+    "SKN",
+    "RTGS",
+    "BI FAST"
+  ]
+}

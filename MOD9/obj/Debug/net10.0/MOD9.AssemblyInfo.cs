@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MOD9")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+009e63cbfe07924be8993ce24846d342e40ee140")]
 [assembly: System.Reflection.AssemblyProductAttribute("MOD9")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MOD9")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
